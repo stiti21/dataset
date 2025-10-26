@@ -1,0 +1,13 @@
+From: Bob Smith <bob.smith@example.com>
+To: carol.smith@hotmail.com, layla.jones@services.org
+Cc: amir.saab@services.org
+Subject: Monthly report attached
+Date: Tue, 26 Nov 2024 08:46:26 -0000
+Message-ID: <133375753b264eb188164ceabed7be47@example.com>
+Return-Path: <mailer@example.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

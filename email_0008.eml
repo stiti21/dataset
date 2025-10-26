@@ -1,0 +1,12 @@
+From: Dave Al-hassan <dave.al-hassan@payment-alerts.net>
+To: dave.haddad@gmail.com
+Subject: Invoice attached (click to view)
+Date: Fri, 15 Mar 2024 10:04:14 -0000
+Message-ID: <265fedeb328247fa8ca53ff6d38b2ad0@verify-now.co>
+Return-Path: <bounce@verify-now.co>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

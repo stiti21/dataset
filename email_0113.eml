@@ -1,0 +1,12 @@
+From: Yusuf Haddad <yusuf.haddad@secure-login.com>
+To: mona.al-hassan@example.com, erica.abdul@university.edu
+Subject: Update billing information
+Date: Mon, 03 Jun 2024 00:10:59 -0000
+Message-ID: <14ad0557af53459c949171103c07ab13@secure-login.com>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=fail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

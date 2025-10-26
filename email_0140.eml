@@ -1,0 +1,12 @@
+From: Carol Abdul <carol.abdul@acme-corp.com>
+To: samar.khan@acme-corp.com, dave.khan@hotmail.com
+Subject: Your invoice from Acme Corp
+Date: Sun, 03 Dec 2023 02:51:08 -0000
+Message-ID: <4dd4b99ab35a4ed9b9cd716c66bc1341@acme-corp.com>
+Return-Path: <carol.abdul@acme-corp.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

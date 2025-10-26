@@ -1,0 +1,12 @@
+From: Erica Haddad <erica.haddad@university.edu>
+To: bob.smith@services.org
+Subject: Project update
+Date: Tue, 10 Dec 2024 21:05:40 -0000
+Message-ID: <e34832e023f94ec3af24e3f0372dfeb2@university.edu>
+Return-Path: <mailer@university.edu>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

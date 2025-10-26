@@ -1,0 +1,13 @@
+From: Yusuf Doe <yusuf.doe@acme-corp.com>
+To: amir.smith@yahoo.com
+Cc: bob.titi@university.edu, alice.abdul@university.edu
+Subject: Invitation: team lunch
+Date: Sat, 19 Oct 2024 18:00:32 -0000
+Message-ID: <613c878a6b0948d8943241a15660d288@acme-corp.com>
+Return-Path: <yusuf.doe@acme-corp.com>
+Authentication-Results: SPF=neutral; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

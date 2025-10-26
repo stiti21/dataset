@@ -1,0 +1,12 @@
+From: Erica Jones <erica.jones@secure-login.com>
+To: samar.al-hassan@example.com
+Subject: Confirm recent transaction
+Date: Thu, 16 Oct 2025 07:33:43 -0000
+Message-ID: <f1cea29e727f42a180fc6006dface3a6@secure-login.com>
+Return-Path: <erica.jones@yahoo.com>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

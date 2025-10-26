@@ -1,0 +1,13 @@
+From: Yusuf Haddad <yusuf.haddad@verify-now.co>
+To: bob.khan@example.com
+Cc: mona.doe@university.edu
+Subject: Security Alert: Unusual sign-in detected
+Date: Tue, 23 Sep 2025 05:07:34 -0000
+Message-ID: <513208b3991f4919a0f6f5fcfe38a6e1@verify-now.co>
+Return-Path: <yusuf.haddad@hotmail.com>
+Authentication-Results: SPF=fail; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

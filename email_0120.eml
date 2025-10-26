@@ -1,0 +1,12 @@
+From: Alice Jones <alice.jones@payment-alerts.net>
+To: layla.saab@acme-corp.com
+Subject: Invoice attached (click to view)
+Date: Wed, 26 Mar 2025 19:46:36 -0000
+Message-ID: <d8c32c048a4d4ba78d80c6f055835815@payment-alerts.net>
+Return-Path: <alice.jones@payment-alerts.net>
+Authentication-Results: SPF=fail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

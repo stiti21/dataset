@@ -1,0 +1,12 @@
+From: Dave Al-hassan <dave.al-hassan@banking.com>
+To: samar.brown@acme-corp.com
+Subject: Monthly report attached
+Date: Fri, 25 Apr 2025 22:48:14 -0000
+Message-ID: <e51aef3aeaac4c38b7c1baada15461e5@banking.com>
+Return-Path: <postmaster@banking.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,13 @@
+From: Samar Farah <samar.farah@gmail.com>
+To: yusuf.khan@banking.com
+Cc: omar.jones@acme-corp.com
+Subject: Project update
+Date: Mon, 09 Dec 2024 05:09:40 -0000
+Message-ID: <0c433dd356564a26b8a5c14b49644629@gmail.com>
+Return-Path: <mailer@gmail.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

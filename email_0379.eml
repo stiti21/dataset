@@ -1,0 +1,12 @@
+From: Omar Farah <omar.farah@example.com>
+To: erica.smith@banking.com
+Subject: Monthly report attached
+Date: Sat, 21 Sep 2024 05:24:40 -0000
+Message-ID: <af31e29bfb5044bbb9f2be0164b52651@example.com>
+Return-Path: <bounce@example.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

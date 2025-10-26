@@ -1,0 +1,13 @@
+From: Mona Abdul <mona.abdul@example.com>
+To: layla.smith@university.edu
+Cc: amir.haddad@example.com, samar.farah@example.com
+Subject: Your invoice from Acme Corp
+Date: Fri, 16 Feb 2024 09:59:49 -0000
+Message-ID: <01130e8bf6bf4074ab2e415bfe0469d8@example.com>
+Return-Path: <postmaster@example.com>
+Authentication-Results: SPF=pass; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

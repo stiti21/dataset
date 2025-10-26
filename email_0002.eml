@@ -1,0 +1,13 @@
+From: Alice Brown <alice.brown@reset-account.xyz>
+To: mona.khan@hotmail.com
+Cc: firas.al-hassan@gmail.com, samar.jones@example.com
+Subject: You have a pending payment - confirm
+Date: Tue, 03 Sep 2024 18:33:08 -0000
+Message-ID: <a617fc18dc5c4cadadcc296dc50152ed@gmail.com>
+Return-Path: <alice.brown@gmail.com>
+Authentication-Results: SPF=neutral; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

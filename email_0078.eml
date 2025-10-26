@@ -1,0 +1,13 @@
+From: Erica Brown <erica.brown@reset-account.xyz>
+To: samar.doe@university.edu
+Cc: yusuf.haddad@hotmail.com, omar.smith@university.edu
+Subject: Confirm recent transaction
+Date: Wed, 10 Jan 2024 15:03:41 -0000
+Message-ID: <17c4a67ebd884cc5afb7d7cb2f49c1a3@reset-account.xyz>
+Return-Path: <erica.brown@gmail.com>
+Authentication-Results: SPF=fail; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

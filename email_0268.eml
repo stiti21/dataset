@@ -1,0 +1,12 @@
+From: Mona Al-hassan <mona.al-hassan@reset-account.xyz>
+To: layla.khan@services.org
+Subject: Security Alert: Unusual sign-in detected
+Date: Fri, 18 Jul 2025 22:06:04 -0000
+Message-ID: <cd16a3bfcd5845faa0f9a64c8a4d5e70@reset-account.xyz>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

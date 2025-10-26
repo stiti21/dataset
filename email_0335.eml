@@ -1,0 +1,12 @@
+From: Erica Jones <erica.jones@secure-login.com>
+To: amir.jones@hotmail.com
+Subject: Confirm recent transaction
+Date: Sat, 03 Feb 2024 09:07:10 -0000
+Message-ID: <e0d28ba6581446f2a99eff4a45e766ba@secure-login.com>
+Return-Path: <bounce@verify-now.co>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

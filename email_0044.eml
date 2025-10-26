@@ -1,0 +1,12 @@
+From: Samar Haddad <samar.haddad@acme-corp.com>
+To: samar.abdul@acme-corp.com, carol.smith@yahoo.com
+Subject: Semester schedule
+Date: Wed, 26 Feb 2025 21:34:42 -0000
+Message-ID: <00381c5d4e5e495ab6836f1bdf84c149@acme-corp.com>
+Return-Path: <bounce@acme-corp.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,13 @@
+From: Amir Haddad <amir.haddad@mail-secure-info.org>
+To: layla.jones@example.com
+Cc: samar.farah@acme-corp.com
+Subject: You have a pending payment - confirm
+Date: Fri, 14 Mar 2025 02:45:32 -0000
+Message-ID: <f9a3856cbcdf47de9d14292c6235cf32@mail-secure-info.org>
+Return-Path: <bounce@hotmail.com>
+Authentication-Results: SPF=pass; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

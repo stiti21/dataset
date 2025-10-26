@@ -1,0 +1,13 @@
+From: Yusuf Saab <yusuf.saab@reset-account.xyz>
+To: alice.jones@gmail.com
+Cc: amir.abdul@example.com, omar.farah@gmail.com
+Subject: URGENT: Verify your account now
+Date: Mon, 17 Feb 2025 02:21:52 -0000
+Message-ID: <7368f4cf847d41a3bfb0a39c4993c37e@reset-account.xyz>
+Return-Path: <yusuf.saab@reset-account.xyz>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

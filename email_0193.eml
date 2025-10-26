@@ -1,0 +1,12 @@
+From: Bob Khan <bob.khan@mail-secure-info.org>
+To: mona.abdul@banking.com
+Subject: You have a pending payment - confirm
+Date: Tue, 08 Oct 2024 16:38:15 -0000
+Message-ID: <236af7b41ce047509f389f80619f096e@mail-secure-info.org>
+Return-Path: <bounce@yahoo.com>
+Authentication-Results: SPF=neutral; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

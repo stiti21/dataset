@@ -1,0 +1,13 @@
+From: Layla Titi <layla.titi@gmail.com>
+To: erica.smith@example.com
+Cc: omar.khan@services.org
+Subject: Re: the proposal
+Date: Fri, 18 Oct 2024 06:46:17 -0000
+Message-ID: <f331ee4e3a084fb7890638ad992f128f@gmail.com>
+Return-Path: <mailer@gmail.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

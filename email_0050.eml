@@ -1,0 +1,12 @@
+From: Bob Brown <bob.brown@secure-login.com>
+To: carol.doe@yahoo.com
+Subject: Action required: reset your password
+Date: Sat, 28 Dec 2024 00:37:50 -0000
+Message-ID: <3989bc0c73ab4c67a514f2ac950af02f@secure-login.com>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

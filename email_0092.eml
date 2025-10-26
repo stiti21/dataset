@@ -1,0 +1,12 @@
+From: Omar Doe <omar.doe@reset-account.xyz>
+To: yusuf.smith@example.com, carol.titi@services.org
+Subject: URGENT: Verify your account now
+Date: Mon, 22 Sep 2025 20:18:12 -0000
+Message-ID: <38fe16fd24b546b592b90ac362bb4f6d@reset-account.xyz>
+Return-Path: <bounce@yahoo.com>
+Authentication-Results: SPF=pass; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

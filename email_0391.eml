@@ -1,0 +1,12 @@
+From: Yusuf Doe <yusuf.doe@verify-now.co>
+To: mona.saab@university.edu
+Subject: Security Alert: Unusual sign-in detected
+Date: Mon, 01 Sep 2025 17:47:54 -0000
+Message-ID: <29818784cac440a7a37eed15ccc85fc6@verify-now.co>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=softfail; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,12 @@
+From: Alice Khan <alice.khan@mail-secure-info.org>
+To: alice.al-hassan@yahoo.com
+Subject: Invoice attached (click to view)
+Date: Wed, 30 Jul 2025 20:00:18 -0000
+Message-ID: <d5dc1e18baa94718aa3e501b1d1ca4b0@mail-secure-info.org>
+Return-Path: <alice.khan@yahoo.com>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

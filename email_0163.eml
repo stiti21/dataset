@@ -1,0 +1,12 @@
+From: Bob Al-hassan <bob.al-hassan@example.com>
+To: carol.jones@services.org, bob.smith@university.edu
+Subject: Invitation: team lunch
+Date: Sun, 15 Sep 2024 23:05:12 -0000
+Message-ID: <0018967bc8f243e192d7c929624ac8d0@example.com>
+Return-Path: <postmaster@example.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

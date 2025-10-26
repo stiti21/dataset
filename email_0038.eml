@@ -1,0 +1,12 @@
+From: Amir Doe <amir.doe@gmail.com>
+To: yusuf.doe@banking.com
+Subject: Your invoice from Acme Corp
+Date: Tue, 08 Jul 2025 08:30:48 -0000
+Message-ID: <0a139516e08e4225ae929893f3aa687b@gmail.com>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

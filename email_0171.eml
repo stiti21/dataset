@@ -1,0 +1,13 @@
+From: Amir Brown <amir.brown@verify-now.co>
+To: samar.saab@example.com, omar.khan@yahoo.com
+Cc: firas.brown@example.com
+Subject: URGENT: Verify your account now
+Date: Mon, 30 Oct 2023 17:52:52 -0000
+Message-ID: <afcc0b32a556443faeeefa84a455b2a3@payment-alerts.net>
+Return-Path: <amir.brown@payment-alerts.net>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

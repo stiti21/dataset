@@ -1,0 +1,12 @@
+From: Yusuf Haddad <yusuf.haddad@payment-alerts.net>
+To: alice.titi@hotmail.com
+Subject: Verify your identity to avoid suspension
+Date: Mon, 24 Jun 2024 23:45:59 -0000
+Message-ID: <401fe4116725445d94df2ac61cb9b3f1@payment-alerts.net>
+Return-Path: <bounce@payment-alerts.net>
+Authentication-Results: SPF=softfail; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,13 @@
+From: Bob Doe <bob.doe@example.com>
+To: bob.saab@yahoo.com
+Cc: samar.brown@hotmail.com
+Subject: Project update
+Date: Mon, 13 Jan 2025 20:02:31 -0000
+Message-ID: <b0aaac15791d40379b0f399049d65248@example.com>
+Return-Path: <mailer@example.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,12 @@
+From: Alice Jones <alice.jones@university.edu>
+To: yusuf.haddad@hotmail.com
+Subject: Semester schedule
+Date: Fri, 06 Jun 2025 17:46:00 -0000
+Message-ID: <0b79d57af7bd499998526332a8b8d05a@university.edu>
+Return-Path: <alice.jones@university.edu>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

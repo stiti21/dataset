@@ -1,0 +1,13 @@
+From: Amir Haddad <amir.haddad@secure-login.com>
+To: carol.titi@yahoo.com, omar.titi@acme-corp.com
+Cc: omar.farah@example.com
+Subject: URGENT: Verify your account now
+Date: Mon, 11 Mar 2024 05:46:21 -0000
+Message-ID: <18e711e7602c4bfeb9f6235b8054957b@secure-login.com>
+Return-Path: <amir.haddad@verify-now.co>
+Authentication-Results: SPF=softfail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

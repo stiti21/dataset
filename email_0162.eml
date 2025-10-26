@@ -1,0 +1,13 @@
+From: Omar Jones <omar.jones@secure-login.com>
+To: bob.smith@hotmail.com
+Cc: dave.abdul@hotmail.com
+Subject: Action required: reset your password
+Date: Wed, 30 Jul 2025 19:56:54 -0000
+Message-ID: <c759eb097bb347fda074ece964d28399@gmail.com>
+Return-Path: <omar.jones@gmail.com>
+Authentication-Results: SPF=softfail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

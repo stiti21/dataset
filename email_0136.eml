@@ -1,0 +1,13 @@
+From: Omar Doe <omar.doe@university.edu>
+To: omar.saab@university.edu
+Cc: omar.khan@gmail.com, mona.titi@example.com
+Subject: Invitation: team lunch
+Date: Sun, 09 Jun 2024 02:01:03 -0000
+Message-ID: <f11dd818951e4820824e78b122d1ff68@university.edu>
+Return-Path: <bounce@university.edu>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

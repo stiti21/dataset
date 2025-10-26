@@ -1,0 +1,12 @@
+From: Yusuf Farah <yusuf.farah@mail-secure-info.org>
+To: bob.smith@example.com
+Subject: Confirm recent transaction
+Date: Sat, 16 Nov 2024 02:09:39 -0000
+Message-ID: <aa6126dcda1348a6b5faa2ef431d6c72@mail-secure-info.org>
+Return-Path: <yusuf.farah@mail-secure-info.org>
+Authentication-Results: SPF=softfail; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,12 @@
+From: Bob Saab <bob.saab@hotmail.com>
+To: omar.titi@services.org
+Subject: Your invoice from Acme Corp
+Date: Wed, 28 Feb 2024 03:23:42 -0000
+Message-ID: <9bb301d4cdfe462a826a95b24a5be5de@hotmail.com>
+Return-Path: <bounce@hotmail.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,12 @@
+From: Erica Khan <erica.khan@reset-account.xyz>
+To: alice.al-hassan@yahoo.com
+Subject: Security Alert: Unusual sign-in detected
+Date: Mon, 05 Feb 2024 09:48:54 -0000
+Message-ID: <3fde068a51c34a5a80f15e9d73c547c6@reset-account.xyz>
+Return-Path: <bounce@secure-login.com>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

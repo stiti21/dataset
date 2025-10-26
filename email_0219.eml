@@ -1,0 +1,13 @@
+From: Layla Haddad <layla.haddad@reset-account.xyz>
+To: samar.al-hassan@acme-corp.com
+Cc: carol.titi@yahoo.com
+Subject: Action required: reset your password
+Date: Sat, 20 Jan 2024 09:23:19 -0000
+Message-ID: <b3a391ed979945fe8d5c8c387ac109be@reset-account.xyz>
+Return-Path: <layla.haddad@secure-login.com>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

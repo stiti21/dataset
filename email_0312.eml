@@ -1,0 +1,12 @@
+From: Mona Jones <mona.jones@acme-corp.com>
+To: erica.titi@yahoo.com
+Subject: Notes from today's call
+Date: Fri, 12 Apr 2024 11:21:37 -0000
+Message-ID: <191fd77436504e809d4d6c23d5fd92ac@acme-corp.com>
+Return-Path: <mailer@acme-corp.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

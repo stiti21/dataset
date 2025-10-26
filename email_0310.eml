@@ -1,0 +1,13 @@
+From: Bob Abdul <bob.abdul@example.com>
+To: amir.brown@services.org
+Cc: omar.saab@yahoo.com
+Subject: Re: the proposal
+Date: Tue, 16 Jul 2024 05:50:57 -0000
+Message-ID: <e35d38dbd37a46a79fec51bd9f337486@example.com>
+Return-Path: <postmaster@example.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

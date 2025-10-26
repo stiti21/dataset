@@ -1,0 +1,12 @@
+From: Alice Abdul <alice.abdul@secure-login.com>
+To: mona.khan@acme-corp.com
+Subject: Verify your identity to avoid suspension
+Date: Wed, 01 Jan 2025 20:59:04 -0000
+Message-ID: <d0ae56ae48c242dfb9b11acdcbea143f@payment-alerts.net>
+Return-Path: <bounce@payment-alerts.net>
+Authentication-Results: SPF=fail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

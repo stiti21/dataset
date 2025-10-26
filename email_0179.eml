@@ -1,0 +1,13 @@
+From: Carol Al-hassan <carol.al-hassan@verify-now.co>
+To: alice.abdul@hotmail.com
+Cc: samar.khan@example.com, firas.jones@acme-corp.com
+Subject: URGENT: Verify your account now
+Date: Tue, 26 Nov 2024 07:05:38 -0000
+Message-ID: <47444aa6b3a546e4adc21747f41d3c41@verify-now.co>
+Return-Path: <bounce@verify-now.co>
+Authentication-Results: SPF=softfail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

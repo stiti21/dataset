@@ -1,0 +1,12 @@
+From: Carol Farah <carol.farah@mail-secure-info.org>
+To: omar.abdul@university.edu
+Subject: Confirm recent transaction
+Date: Fri, 01 Dec 2023 05:39:47 -0000
+Message-ID: <a048d9a07413422088398d847bbb3ced@mail-secure-info.org>
+Return-Path: <carol.farah@secure-login.com>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

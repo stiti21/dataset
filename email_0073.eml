@@ -1,0 +1,12 @@
+From: Erica Abdul <erica.abdul@verify-now.co>
+To: dave.saab@university.edu
+Subject: URGENT: Verify your account now
+Date: Sat, 04 May 2024 21:20:26 -0000
+Message-ID: <7023619ebb914346bc975431bd623b3c@verify-now.co>
+Return-Path: <bounce@verify-now.co>
+Authentication-Results: SPF=softfail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

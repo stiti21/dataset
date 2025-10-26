@@ -1,0 +1,12 @@
+From: Omar Smith <omar.smith@mail-secure-info.org>
+To: erica.smith@university.edu
+Subject: Confirm recent transaction
+Date: Sun, 21 Jan 2024 13:22:32 -0000
+Message-ID: <0cc48fe5f92d42a99476c82e75c9bce7@verify-now.co>
+Return-Path: <bounce@verify-now.co>
+Authentication-Results: SPF=neutral; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

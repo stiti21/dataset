@@ -1,0 +1,12 @@
+From: Omar Brown <omar.brown@verify-now.co>
+To: dave.smith@example.com
+Subject: Confirm recent transaction
+Date: Mon, 13 Jan 2025 04:21:54 -0000
+Message-ID: <1bd3d8f517be478fb93b4dc84588aabe@yahoo.com>
+Return-Path: <bounce@yahoo.com>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

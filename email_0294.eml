@@ -1,0 +1,12 @@
+From: Amir Khan <amir.khan@reset-account.xyz>
+To: alice.khan@banking.com
+Subject: Update billing information
+Date: Fri, 27 Oct 2023 15:16:55 -0000
+Message-ID: <76628fcfeaf94a59958ad999194f9a52@reset-account.xyz>
+Return-Path: <bounce@payment-alerts.net>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

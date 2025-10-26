@@ -1,0 +1,13 @@
+From: Erica Khan <erica.khan@acme-corp.com>
+To: samar.titi@banking.com
+Cc: layla.brown@yahoo.com
+Subject: Semester schedule
+Date: Sat, 09 Aug 2025 04:44:57 -0000
+Message-ID: <604998c9a0a647e99c077c434e7ae16a@acme-corp.com>
+Return-Path: <bounce@acme-corp.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,13 @@
+From: Samar Abdul <samar.abdul@secure-login.com>
+To: carol.smith@services.org
+Cc: omar.brown@example.com, mona.doe@university.edu
+Subject: You have a pending payment - confirm
+Date: Sun, 05 Oct 2025 21:30:37 -0000
+Message-ID: <a074c57e760c435cadc5abee0eedc8cc@secure-login.com>
+Return-Path: <bounce@yahoo.com>
+Authentication-Results: SPF=fail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

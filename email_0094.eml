@@ -1,0 +1,12 @@
+From: Mona Brown <mona.brown@reset-account.xyz>
+To: layla.brown@services.org, samar.farah@university.edu
+Subject: Verify your identity to avoid suspension
+Date: Sat, 15 Feb 2025 06:59:30 -0000
+Message-ID: <2a1c580c8db84a7c92a7768edc196e47@reset-account.xyz>
+Return-Path: <mona.brown@reset-account.xyz>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

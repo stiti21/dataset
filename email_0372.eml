@@ -1,0 +1,12 @@
+From: Bob Brown <bob.brown@university.edu>
+To: dave.saab@university.edu, bob.al-hassan@banking.com
+Subject: Semester schedule
+Date: Fri, 08 Mar 2024 19:32:10 -0000
+Message-ID: <b8e5096addc243ddaca6eeb6e9bbe162@university.edu>
+Return-Path: <bounce@university.edu>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

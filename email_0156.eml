@@ -1,0 +1,12 @@
+From: Omar Smith <omar.smith@reset-account.xyz>
+To: amir.doe@acme-corp.com
+Subject: You have a pending payment - confirm
+Date: Fri, 07 Jun 2024 10:02:06 -0000
+Message-ID: <b996f710c54c4fce844910a29a391cfe@reset-account.xyz>
+Return-Path: <bounce@mail-secure-info.org>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

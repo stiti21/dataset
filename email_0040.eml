@@ -1,0 +1,12 @@
+From: Samar Farah <samar.farah@services.org>
+To: samar.jones@hotmail.com
+Subject: Your invoice from Acme Corp
+Date: Sat, 20 Sep 2025 20:02:54 -0000
+Message-ID: <14ace73193774ea3a89e3f4baa66569b@services.org>
+Return-Path: <bounce@services.org>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

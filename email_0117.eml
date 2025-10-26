@@ -1,0 +1,13 @@
+From: Amir Farah <amir.farah@secure-login.com>
+To: samar.haddad@services.org
+Cc: alice.titi@gmail.com, layla.doe@acme-corp.com
+Subject: Security Alert: Unusual sign-in detected
+Date: Sun, 11 Aug 2024 10:37:23 -0000
+Message-ID: <cc870c2a74f24e1fb1695e469d62aa55@secure-login.com>
+Return-Path: <bounce@secure-login.com>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

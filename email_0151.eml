@@ -1,0 +1,13 @@
+From: Yusuf Abdul <yusuf.abdul@payment-alerts.net>
+To: alice.al-hassan@example.com
+Cc: omar.saab@yahoo.com, erica.farah@gmail.com
+Subject: Verify your identity to avoid suspension
+Date: Tue, 07 Nov 2023 16:44:13 -0000
+Message-ID: <1109e682214d4a95afcf2aed3b5469bc@payment-alerts.net>
+Return-Path: <bounce@payment-alerts.net>
+Authentication-Results: SPF=fail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

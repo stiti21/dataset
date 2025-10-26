@@ -1,0 +1,12 @@
+From: Mona Titi <mona.titi@mail-secure-info.org>
+To: alice.farah@acme-corp.com
+Subject: URGENT: Verify your account now
+Date: Fri, 11 Jul 2025 22:11:47 -0000
+Message-ID: <e189cc4d28124e009f7988676ffb7be8@verify-now.co>
+Return-Path: <bounce@verify-now.co>
+Authentication-Results: SPF=neutral; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

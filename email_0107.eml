@@ -1,0 +1,12 @@
+From: Bob Khan <bob.khan@payment-alerts.net>
+To: layla.khan@banking.com, alice.smith@example.com
+Subject: Confirm recent transaction
+Date: Mon, 29 Apr 2024 03:20:27 -0000
+Message-ID: <a8f1e9f0d0b746abb428b10cd5d49dd1@payment-alerts.net>
+Return-Path: <bob.khan@hotmail.com>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,13 @@
+From: Samar Haddad <samar.haddad@mail-secure-info.org>
+To: dave.doe@example.com
+Cc: carol.abdul@banking.com, amir.al-hassan@example.com
+Subject: Verify your identity to avoid suspension
+Date: Thu, 24 Apr 2025 02:16:34 -0000
+Message-ID: <684168952a0c4932be0889695a0a106a@mail-secure-info.org>
+Return-Path: <samar.haddad@reset-account.xyz>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

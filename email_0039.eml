@@ -1,0 +1,12 @@
+From: Alice Farah <alice.farah@payment-alerts.net>
+To: amir.farah@gmail.com
+Subject: You have a pending payment - confirm
+Date: Sun, 05 Jan 2025 08:46:17 -0000
+Message-ID: <dbc5f42e5d4045efad174a0eb87492c5@secure-login.com>
+Return-Path: <alice.farah@secure-login.com>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

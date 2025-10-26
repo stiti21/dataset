@@ -1,0 +1,12 @@
+From: Samar Jones <samar.jones@example.com>
+To: alice.jones@gmail.com
+Subject: Meeting agenda for Monday
+Date: Tue, 07 Nov 2023 11:34:30 -0000
+Message-ID: <c17fa27a5627494693b437e865d91af6@example.com>
+Return-Path: <postmaster@example.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

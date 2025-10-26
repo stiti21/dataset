@@ -1,0 +1,13 @@
+From: Amir Saab <amir.saab@verify-now.co>
+To: erica.doe@gmail.com
+Cc: omar.haddad@services.org, layla.haddad@example.com
+Subject: You have a pending payment - confirm
+Date: Fri, 15 Dec 2023 18:06:19 -0000
+Message-ID: <a8fe22e7155a43509a500870c8eb7a0b@verify-now.co>
+Return-Path: <amir.saab@payment-alerts.net>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

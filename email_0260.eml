@@ -1,0 +1,12 @@
+From: Bob Farah <bob.farah@services.org>
+To: erica.saab@services.org
+Subject: Your invoice from Acme Corp
+Date: Fri, 26 Apr 2024 16:20:40 -0000
+Message-ID: <b23cfd960abd428fad9ef0681d6abc92@services.org>
+Return-Path: <mailer@services.org>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

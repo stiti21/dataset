@@ -1,0 +1,12 @@
+From: Bob Khan <bob.khan@mail-secure-info.org>
+To: firas.saab@banking.com
+Subject: You have a pending payment - confirm
+Date: Thu, 28 Dec 2023 19:30:32 -0000
+Message-ID: <e42ee5f75d4d4394a4b25907a91cfe80@mail-secure-info.org>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

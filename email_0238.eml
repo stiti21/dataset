@@ -1,0 +1,12 @@
+From: Layla Abdul <layla.abdul@services.org>
+To: samar.abdul@acme-corp.com
+Subject: Your invoice from Acme Corp
+Date: Thu, 10 Oct 2024 20:47:39 -0000
+Message-ID: <914dba5a67be4a34be2d225bbe2f4883@services.org>
+Return-Path: <postmaster@services.org>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

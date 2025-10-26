@@ -1,0 +1,13 @@
+From: Carol Abdul <carol.abdul@verify-now.co>
+To: omar.titi@yahoo.com
+Cc: bob.doe@yahoo.com, bob.farah@hotmail.com
+Subject: Security Alert: Unusual sign-in detected
+Date: Wed, 08 Jan 2025 01:00:55 -0000
+Message-ID: <b90f9df36a5e401da3fba1570c4df568@verify-now.co>
+Return-Path: <bounce@yahoo.com>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

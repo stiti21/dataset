@@ -1,0 +1,12 @@
+From: Yusuf Al-hassan <yusuf.al-hassan@gmail.com>
+To: samar.brown@services.org
+Subject: Your invoice from Acme Corp
+Date: Tue, 02 Apr 2024 10:33:19 -0000
+Message-ID: <2f5a0f143f0242d39fe135107a0cb747@gmail.com>
+Return-Path: <yusuf.al-hassan@gmail.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

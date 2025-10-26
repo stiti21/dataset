@@ -1,0 +1,12 @@
+From: Erica Khan <erica.khan@reset-account.xyz>
+To: erica.haddad@example.com
+Subject: Invoice attached (click to view)
+Date: Mon, 24 Mar 2025 01:53:29 -0000
+Message-ID: <8fbe7a29036d426495bc72e30d7d1bd7@reset-account.xyz>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

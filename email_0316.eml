@@ -1,0 +1,13 @@
+From: Bob Saab <bob.saab@gmail.com>
+To: carol.doe@banking.com
+Cc: yusuf.titi@gmail.com
+Subject: Semester schedule
+Date: Fri, 10 Jan 2025 16:00:53 -0000
+Message-ID: <bc29e95eb74040919b02fb345816ca72@gmail.com>
+Return-Path: <bob.saab@gmail.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,12 @@
+From: Alice Brown <alice.brown@reset-account.xyz>
+To: bob.al-hassan@yahoo.com
+Subject: Confirm recent transaction
+Date: Wed, 27 Mar 2024 17:39:55 -0000
+Message-ID: <657e98aad6f14bdcbfaa9a71f49b5624@reset-account.xyz>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

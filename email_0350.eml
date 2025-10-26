@@ -1,0 +1,12 @@
+From: Carol Doe <carol.doe@acme-corp.com>
+To: omar.khan@hotmail.com
+Subject: Semester schedule
+Date: Sat, 24 Aug 2024 21:26:14 -0000
+Message-ID: <6e47fdb2764940f99c850e0afa7fc791@acme-corp.com>
+Return-Path: <postmaster@acme-corp.com>
+Authentication-Results: SPF=neutral; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

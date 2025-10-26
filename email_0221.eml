@@ -1,0 +1,12 @@
+From: Firas Smith <firas.smith@mail-secure-info.org>
+To: layla.smith@yahoo.com
+Subject: Verify your identity to avoid suspension
+Date: Wed, 08 Nov 2023 14:30:26 -0000
+Message-ID: <02c367710ebd44878edd43064d8d5787@mail-secure-info.org>
+Return-Path: <firas.smith@verify-now.co>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

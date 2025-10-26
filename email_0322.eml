@@ -1,0 +1,12 @@
+From: Erica Khan <erica.khan@payment-alerts.net>
+To: erica.smith@acme-corp.com
+Subject: You have a pending payment - confirm
+Date: Thu, 21 Dec 2023 00:53:17 -0000
+Message-ID: <8e56d54184974ddaa4ffdae8897258ad@payment-alerts.net>
+Return-Path: <erica.khan@payment-alerts.net>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

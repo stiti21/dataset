@@ -1,0 +1,12 @@
+From: Alice Farah <alice.farah@verify-now.co>
+To: carol.abdul@acme-corp.com
+Subject: Security Alert: Unusual sign-in detected
+Date: Fri, 27 Dec 2024 03:46:05 -0000
+Message-ID: <6f102ecb51f945159d276d9970b26fdc@verify-now.co>
+Return-Path: <alice.farah@reset-account.xyz>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,13 @@
+From: Dave Saab <dave.saab@mail-secure-info.org>
+To: omar.titi@banking.com
+Cc: samar.khan@banking.com, bob.titi@services.org
+Subject: Confirm recent transaction
+Date: Tue, 05 Dec 2023 09:28:37 -0000
+Message-ID: <1fef801980a84db7914322cd35167cb2@mail-secure-info.org>
+Return-Path: <bounce@hotmail.com>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,12 @@
+From: Bob Smith <bob.smith@yahoo.com>
+To: layla.titi@example.com
+Subject: Invitation: team lunch
+Date: Fri, 20 Sep 2024 00:17:26 -0000
+Message-ID: <a6bc1e24139e428c8501e71cc6cc1657@yahoo.com>
+Return-Path: <mailer@yahoo.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

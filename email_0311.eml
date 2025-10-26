@@ -1,0 +1,13 @@
+From: Dave Al-hassan <dave.al-hassan@mail-secure-info.org>
+To: firas.abdul@acme-corp.com
+Cc: omar.haddad@university.edu, bob.haddad@gmail.com
+Subject: Security Alert: Unusual sign-in detected
+Date: Sun, 04 May 2025 06:52:24 -0000
+Message-ID: <f264a80a9b2343cea8bcfc7fe11bd7c4@mail-secure-info.org>
+Return-Path: <bounce@verify-now.co>
+Authentication-Results: SPF=neutral; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

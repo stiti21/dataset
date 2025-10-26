@@ -1,0 +1,12 @@
+From: Yusuf Abdul <yusuf.abdul@verify-now.co>
+To: yusuf.haddad@example.com
+Subject: Confirm recent transaction
+Date: Sat, 28 Dec 2024 09:04:54 -0000
+Message-ID: <d94ff9e0d51148278b1ae4f3838b42c2@verify-now.co>
+Return-Path: <bounce@hotmail.com>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

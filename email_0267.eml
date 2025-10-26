@@ -1,0 +1,13 @@
+From: Yusuf Haddad <yusuf.haddad@payment-alerts.net>
+To: bob.titi@hotmail.com
+Cc: layla.brown@acme-corp.com, alice.farah@services.org
+Subject: Action required: reset your password
+Date: Tue, 30 Jan 2024 03:53:40 -0000
+Message-ID: <68db5db8f26d470b9eca89263de3d9b0@yahoo.com>
+Return-Path: <yusuf.haddad@yahoo.com>
+Authentication-Results: SPF=neutral; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

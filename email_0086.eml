@@ -1,0 +1,13 @@
+From: Omar Abdul <omar.abdul@verify-now.co>
+To: firas.saab@example.com
+Cc: mona.khan@university.edu, layla.titi@university.edu
+Subject: Verify your identity to avoid suspension
+Date: Sat, 25 Jan 2025 00:46:50 -0000
+Message-ID: <8e452b8c339d4ef89ea29ee72a0e293a@verify-now.co>
+Return-Path: <bounce@verify-now.co>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

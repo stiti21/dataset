@@ -1,0 +1,13 @@
+From: Alice Titi <alice.titi@hotmail.com>
+To: layla.titi@banking.com
+Cc: dave.brown@acme-corp.com
+Subject: Your invoice from Acme Corp
+Date: Tue, 22 Jul 2025 21:38:53 -0000
+Message-ID: <2168994d280d4c049435ceb8e8c9e299@hotmail.com>
+Return-Path: <bounce@hotmail.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

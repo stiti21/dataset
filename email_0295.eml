@@ -1,0 +1,12 @@
+From: Samar Khan <samar.khan@payment-alerts.net>
+To: dave.smith@hotmail.com
+Subject: Update billing information
+Date: Sat, 01 Jun 2024 21:21:43 -0000
+Message-ID: <8715bcd7272e4e34b5442ceb9d6543f7@payment-alerts.net>
+Return-Path: <bounce@reset-account.xyz>
+Authentication-Results: SPF=neutral; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

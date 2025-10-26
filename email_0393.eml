@@ -1,0 +1,12 @@
+From: Dave Jones <dave.jones@payment-alerts.net>
+To: mona.abdul@hotmail.com
+Subject: Action required: reset your password
+Date: Mon, 01 Apr 2024 17:35:23 -0000
+Message-ID: <ca2b36ee94254b4eab8f77e22489441d@payment-alerts.net>
+Return-Path: <bounce@mail-secure-info.org>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

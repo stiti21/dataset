@@ -1,0 +1,12 @@
+From: Dave Haddad <dave.haddad@example.com>
+To: layla.farah@yahoo.com
+Subject: Monthly report attached
+Date: Fri, 29 Nov 2024 11:22:31 -0000
+Message-ID: <3df19a21a34d43588ff08457bf14399a@example.com>
+Return-Path: <postmaster@example.com>
+Authentication-Results: SPF=pass; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,13 @@
+From: Yusuf Al-hassan <yusuf.al-hassan@reset-account.xyz>
+To: dave.titi@university.edu
+Cc: yusuf.al-hassan@example.com, firas.doe@university.edu
+Subject: Action required: reset your password
+Date: Wed, 06 Nov 2024 00:40:42 -0000
+Message-ID: <ec2723686be64b30aa841e7eede8c358@reset-account.xyz>
+Return-Path: <bounce@yahoo.com>
+Authentication-Results: SPF=fail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

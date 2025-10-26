@@ -1,0 +1,12 @@
+From: Samar Titi <samar.titi@reset-account.xyz>
+To: carol.farah@gmail.com
+Subject: You have a pending payment - confirm
+Date: Mon, 13 May 2024 06:44:13 -0000
+Message-ID: <2eae5389a1084084b1ee05f7cffba19a@reset-account.xyz>
+Return-Path: <bounce@secure-login.com>
+Authentication-Results: SPF=fail; DKIM=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

@@ -1,0 +1,12 @@
+From: Yusuf Al-hassan <yusuf.al-hassan@reset-account.xyz>
+To: mona.brown@example.com
+Subject: Security Alert: Unusual sign-in detected
+Date: Wed, 14 Aug 2024 05:46:16 -0000
+Message-ID: <0f073027d46e4913bfad7c35cb06a63f@reset-account.xyz>
+Return-Path: <bounce@yahoo.com>
+Authentication-Results: SPF=softfail; DKIM=fail
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.

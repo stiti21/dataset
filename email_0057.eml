@@ -1,0 +1,13 @@
+From: Dave Khan <dave.khan@payment-alerts.net>
+To: firas.jones@acme-corp.com
+Cc: carol.abdul@hotmail.com, layla.titi@example.com
+Subject: Confirm recent transaction
+Date: Fri, 12 Sep 2025 01:16:03 -0000
+Message-ID: <5fd17855d9684f9d998df9ba72f4744e@gmail.com>
+Return-Path: <bounce@gmail.com>
+Authentication-Results: SPF=fail; DKIM=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+This file contains only headers for dataset generation and testing.
